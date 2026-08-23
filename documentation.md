@@ -12,5 +12,5 @@ Inspo:
 worklouder keyboard: 
 pros: aesthetically pleasing,
 cons: prebuilt, expensive, ortholinear 
-<img width="288" height="364" alt="Screenshot 2026-08-22 at 20 13 41" src="https://github.com/user-attachments/assets/fa3c827d-57d3-4d70-b416-e0460998eea0" />
+<img width="200" height="253" alt="Screenshot 2026-08-22 at 20 13 41" src="https://github.com/user-attachments/assets/fa3c827d-57d3-4d70-b416-e0460998eea0" />
 
