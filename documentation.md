@@ -5,6 +5,7 @@ I am buidling a new custom keyboard to user interchanably with my current XVX M6
 ### This new keyboard will have: 
 - custom PCB
 - custom chassis/case
+- low profile
 - hot swappable switches
 - internal acoustics for dampening
 - cute accent keys
