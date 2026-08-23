@@ -22,3 +22,8 @@ pros: hot swap, engineered by razer
 cons: prebuilt, expensive,
 <img width="170" height="80" alt="Screenshot 2026-08-22 at 20 20 01" src="https://github.com/user-attachments/assets/ff17cd95-cc52-4266-86a8-528e393e9dbf" />
 
+3. Apple magic keyboard
+flagship keyboard for Macintosh computers
+pros: standard for MacOS, very thin, 
+cons: membrane,
+<img width="407" height="185" alt="Screenshot 2026-08-22 at 20 24 03" src="https://github.com/user-attachments/assets/0fecccec-1729-40c7-8174-8541934657b5" />
