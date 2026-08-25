@@ -10,4 +10,4 @@
 
 ### Key Caps 
 
-Accent Keys-  [tsukimi novelty kit]([url](https://osume.com/products/tsukimi-novelty-kit))
+Accent Keys- https://osume.com/products/tsukimi-novelty-kit
